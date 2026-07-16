@@ -1,0 +1,42 @@
+[
+    {
+        "EventID": "4672",
+        "Source": "Microsoft-Windows-Security-Auditing",
+        "Time": "2026-07-03T04:51:08.4630983Z",
+        "Computer": "LAPTOP-HGFDV453",
+        "Level": "0",
+        "Task": "12548"
+    },
+    {
+        "EventID": "4624",
+        "Source": "Microsoft-Windows-Security-Auditing",
+        "Time": "2026-07-03T04:51:08.4630923Z",
+        "Computer": "LAPTOP-HGFDV453",
+        "Level": "0",
+        "Task": "12544"
+    },
+    {
+        "EventID": "4672",
+        "Source": "Microsoft-Windows-Security-Auditing",
+        "Time": "2026-07-03T04:49:08.2028860Z",
+        "Computer": "LAPTOP-HGFDV453",
+        "Level": "0",
+        "Task": "12548"
+    },
+    {
+        "EventID": "4624",
+        "Source": "Microsoft-Windows-Security-Auditing",
+        "Time": "2026-07-03T04:49:08.2028810Z",
+        "Computer": "LAPTOP-HGFDV453",
+        "Level": "0",
+        "Task": "12544"
+    },
+    {
+        "EventID": "4799",
+        "Source": "Microsoft-Windows-Security-Auditing",
+        "Time": "2026-07-03T04:49:08.1205516Z",
+        "Computer": "LAPTOP-HGFDV453",
+        "Level": "0",
+        "Task": "13826"
+    }
+]

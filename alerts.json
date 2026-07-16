@@ -1,0 +1,130 @@
+[
+    {
+        "Timestamp": "2026-07-16 11:16:32",
+        "Severity": "LOW",
+        "Type": "Process Alert",
+        "Score": 20,
+        "Reasons": [
+            "Known LOLBin: powershell.exe"
+        ],
+        "SHA256": "7600ffe12da441fe89d035b13801e8e91d064bc544a27b19a5cf49f6ab8b18f5",
+        "Process": "powershell.exe",
+        "PID": 4148,
+        "PPID": 16192,
+        "Parent": "Code.exe",
+        "User": "LAPTOP-HGFDV453\\ASUS",
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+    },
+    {
+        "Timestamp": "2026-07-16 10:03:54",
+        "Severity": "MEDIUM",
+        "Type": "Process Alert",
+        "Score": 25,
+        "Reasons": [
+            "Known LOLBin: rundll32.exe"
+        ],
+        "SHA256": "5c066c0a800a0158180ca413148edf84033981010ca624f1637eab71475e3dd5",
+        "Process": "rundll32.exe",
+        "PID": 7420,
+        "PPID": 1560,
+        "Parent": "svchost.exe",
+        "User": "LAPTOP-HGFDV453\\ASUS",
+        "Path": "C:\\Windows\\System32\\rundll32.exe"
+    },
+    {
+        "Timestamp": "2026-07-16 11:13:17",
+        "Severity": "LOW",
+        "Type": "Process Alert",
+        "Score": 15,
+        "Reasons": [
+            "Known LOLBin: cmd.exe"
+        ],
+        "SHA256": "65ec268add3973b6dca64222985da47caeaee44a340b0ec1466782914fd743d9",
+        "Process": "cmd.exe",
+        "PID": 8300,
+        "PPID": 11000,
+        "Parent": "explorer.exe",
+        "User": "LAPTOP-HGFDV453\\ASUS",
+        "Path": "C:\\Windows\\System32\\cmd.exe"
+    },
+    {
+        "Timestamp": "2026-07-16 11:16:39",
+        "Severity": "LOW",
+        "Type": "Process Alert",
+        "Score": 20,
+        "Reasons": [
+            "Known LOLBin: powershell.exe"
+        ],
+        "SHA256": "7600ffe12da441fe89d035b13801e8e91d064bc544a27b19a5cf49f6ab8b18f5",
+        "Process": "powershell.exe",
+        "PID": 8616,
+        "PPID": 16192,
+        "Parent": "Code.exe",
+        "User": "LAPTOP-HGFDV453\\ASUS",
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+    },
+    {
+        "Timestamp": "2026-07-16 11:16:32",
+        "Severity": "LOW",
+        "Type": "Process Alert",
+        "Score": 20,
+        "Reasons": [
+            "Known LOLBin: powershell.exe"
+        ],
+        "SHA256": "7600ffe12da441fe89d035b13801e8e91d064bc544a27b19a5cf49f6ab8b18f5",
+        "Process": "powershell.exe",
+        "PID": 11996,
+        "PPID": 16192,
+        "Parent": "Code.exe",
+        "User": "LAPTOP-HGFDV453\\ASUS",
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+    },
+    {
+        "Timestamp": "2026-07-16 11:16:32",
+        "Severity": "LOW",
+        "Type": "Process Alert",
+        "Score": 20,
+        "Reasons": [
+            "Known LOLBin: powershell.exe"
+        ],
+        "SHA256": "7600ffe12da441fe89d035b13801e8e91d064bc544a27b19a5cf49f6ab8b18f5",
+        "Process": "powershell.exe",
+        "PID": 12720,
+        "PPID": 16192,
+        "Parent": "Code.exe",
+        "User": "LAPTOP-HGFDV453\\ASUS",
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+    },
+    {
+        "Timestamp": "2026-07-16 11:16:32",
+        "Severity": "LOW",
+        "Type": "Process Alert",
+        "Score": 20,
+        "Reasons": [
+            "Known LOLBin: powershell.exe"
+        ],
+        "SHA256": "7600ffe12da441fe89d035b13801e8e91d064bc544a27b19a5cf49f6ab8b18f5",
+        "Process": "powershell.exe",
+        "PID": 18240,
+        "PPID": 16192,
+        "Parent": "Code.exe",
+        "User": "LAPTOP-HGFDV453\\ASUS",
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+    },
+    {
+        "Timestamp": "2026-07-16 11:16:37",
+        "Severity": "LOW",
+        "Type": "Process Alert",
+        "Score": 20,
+        "Reasons": [
+            "Known LOLBin: powershell.exe"
+        ],
+        "SHA256": "7600ffe12da441fe89d035b13801e8e91d064bc544a27b19a5cf49f6ab8b18f5",
+        "Process": "powershell.exe",
+        "PID": 21364,
+        "PPID": 16192,
+        "Parent": "Code.exe",
+        "User": "LAPTOP-HGFDV453\\ASUS",
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+    }
+]
